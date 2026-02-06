@@ -1,39 +1,27 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./destyle.css">
-    <link rel="stylesheet" href="./style.css">
-    <script type="module" src="./script.js"></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="./css/destyle.css">
+	<link rel="stylesheet" href="./css/style.css">
+	<script src="./js/script.js" defer></script>
 </head>
 <body>
-    <h1 class="title">ねこゲーム</h1>
-    <h2 class="caption">カードを2枚めくって、同じ猫のカードを探そう</h2>
-    <p class="result"></p>
-    <p class="getTotal"></p>
+	<h1 class="title">ねこゲーム</h1>
+	<h2 class="description">カードを2枚めくって、同じ猫のカードを探そう</h2>
+	<p class="result"></p>
 
-    <div class="mainarea">
-        <div class="playArea">
-          <div class="cardArea">
+	<div class="mainArea">
+		<div class="playArea">
+			<div class="cardArea"></div>
+		</div>
+		<div class="findArea">
+			<p>みつけた猫：<span class="findTotal"></span>匹</p>
+			<div class="findCardArea"></div>
+		</div>
+	</div>
 
-            <!-- <div class="card">
-                <div class="ura"></div>
-                <div class="omote omote${num}" data-dataid=${num}></div>
-            </div> -->
-
-          </div>
-        </div>
-        <div class="getArea">
-            <p class="getP">みつけた猫：0匹</p>
-            <div class="getCardArea"></div>
-        </div>
-    </div>
-    <!-- <div class="resultModal">
-        <div class="resultBox">
-            <p class="result"></p>
-        </div>
-    </div> -->
 </body>
 </html>
